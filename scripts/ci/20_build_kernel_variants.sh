@@ -50,7 +50,7 @@ test -f "$KERN_SRC/arch/arm64/configs/gaokun3_defconfig"
 if [[ "$BUILD_EL2" == true ]]; then
   : "${KERN_OUT_EL2:?missing KERN_OUT_EL2}"
   test -f "$KERN_SRC_EL2/arch/arm64/configs/gaokun3_defconfig"
-  test -f "$KERN_SRC_EL2/arch/arm64/boot/dts/qcom/sc8280xp-huawei-gaokun3-el2.dts"
+  test -f "$KERN_SRC_EL2/arch/arm64/boot/dts/qcom/sc8280xp-el2.dtso"
 fi
 
 build_variant "$KERN_SRC" "$KERN_OUT"
