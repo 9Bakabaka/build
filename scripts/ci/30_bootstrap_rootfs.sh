@@ -91,9 +91,9 @@ if [ "$ENABLE_RPMFUSION" = "true" ]; then
 
   mkdir -p /etc/pki/rpm-gpg
   cp -a "$ROOTFS_DIR/etc/pki/rpm-gpg/." /etc/pki/rpm-gpg/
-
-  dnf_install --setopt=reposdir="$ROOTFS_DIR/etc/yum.repos.d,/etc/yum.repos.d" \
-    install libavcodec-freeworld
+#  this package is not find in fedora 45 so i need to diable it
+#  dnf_install --setopt=reposdir="$ROOTFS_DIR/etc/yum.repos.d,/etc/yum.repos.d" \
+#    install libavcodec-freeworld
 fi
 
 dnf_install --nogpgcheck install $RPM_PATHS
